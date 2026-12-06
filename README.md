@@ -14,20 +14,7 @@ lunoeは、Windows向けの掲示板ブラウザーです。よく読む板や�
 
 ### Windows に「不明な発行元」と表示された場合
 
-v1.2.0 のインストーラーにはコード署名を付けていないため、Windows が発行元を確認できず、「不明な発行元」と表示することがあります。また、ダウンロード実績などに基づき、Microsoft Defender SmartScreen が警告を表示することもあります。[Microsoft による SmartScreen の説明](https://learn.microsoft.com/ja-jp/windows/apps/package-and-deploy/smartscreen-reputation)
-
-ダウンロードしたファイルが配布物と一致するかは、保存先のフォルダーで PowerShell を開き、次のコマンドで確認できます。
-
-```powershell
-(Get-FileHash -LiteralPath '.\lunoe-Setup-1.2.0-x64.exe' -Algorithm SHA256).Hash
-```
-
-**v1.2.0 の SHA256**  
-`d23f04d4c63f9eb1b21608c34213cb62b065dc0659bde5f8654799d43f51b79f`
-
-英字の大文字・小文字は区別しません。値が異なる場合は実行を中止してください。開発者の PC では、このバージョンのインストーラーを ESET で確認し、脅威の検出はありませんでした。これは確認時点の結果です。
-
-2026年12月6日 15:07（日本時間）の VirusTotal 解析では、68製品のうち DeepInstinct のみが `MALICIOUS` と判定し、ESET-NOD32 と Microsoft は `Undetected` でした。公開レポートには DeepInstinct の具体的な検出理由は表示されていません。最新の結果は [v1.2.0 インストーラーの解析レポート](https://www.virustotal.com/gui/file/d23f04d4c63f9eb1b21608c34213cb62b065dc0659bde5f8654799d43f51b79f) で確認できます。
+v1.2.0 のインストーラーにはコード署名を付けていないため、Windows が発行元を確認できず、「不明な発行元」と表示することがあります。また、ダウンロード実績などに基づき、Microsoft Defender SmartScreen が警告を表示することもあります。
 
 ## はじめての閲覧
 
